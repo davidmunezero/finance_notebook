@@ -34,10 +34,10 @@ The notebook loads the CSV files, performs exploratory analysis, joins transacti
 
 ## Requirements
 
-Install the Python packages used by the notebook:
+Dependencies are listed in [`requirements.txt`](requirements.txt). Install them with:
 
 ```bash
-pip install pandas plotly numpy openpyxl jupyter
+pip install -r requirements.txt
 ```
 
 ## Getting Started
@@ -49,19 +49,26 @@ git clone https://github.com/davidmunezero/finance_notebook.git
 cd finance_notebook
 ```
 
-2. Install the required packages:
+2. (Optional) Create and activate a virtual environment:
 
 ```bash
-pip install pandas plotly numpy openpyxl jupyter
+python -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
 ```
 
-3. Start Jupyter Notebook:
+3. Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Start Jupyter:
 
 ```bash
 jupyter notebook
 ```
 
-4. Open `finance.ipynb` and run the cells from top to bottom.
+5. Open `finance.ipynb` and run the cells from top to bottom.
 
 ## Project Structure
 
@@ -71,6 +78,7 @@ jupyter notebook
 │   ├── categories.csv
 │   └── transactions.csv
 ├── finance.ipynb
+├── requirements.txt
 ├── LICENSE
 └── README.md
 ```
