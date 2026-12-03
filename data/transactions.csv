@@ -1,0 +1,56 @@
+transaction_id,date,type,amount,party,description,category_id
+1,02-09-26,Expense,2000,Moto Rider,Ride to town,4
+2,03-09-26,Expense,4500,Airtel,Data bundle,5
+3,03-09-26,Expense,120000,Landlord,Monthly rent,6
+4,04-09-26,Expense,7000,Simba Supermarket,Groceries,3
+5,05-09-26,Expense,4500,Campus Canteen,Lunch,3
+6,06-09-26,Income,64500,Client B,Tutoring payment,2
+7,08-09-26,Expense,11500,Street Vendor,Snacks,3
+8,08-09-26,Expense,11000,Simba Supermarket,Groceries,3
+9,08-09-26,Expense,5500,Cinema,Movie night,8
+10,14-09-26,Expense,2000,Moto Rider,Ride to town,4
+11,18-09-26,Expense,11500,Clinic,Consultation,9
+12,19-09-26,Expense,3000,Moto Rider,Ride to town,4
+13,22-09-26,Expense,14500,Campus Canteen,Lunch,3
+14,23-09-26,Expense,19500,University Bursar,Fees installment,7
+15,24-09-26,Expense,14000,Simba Supermarket,Groceries,3
+16,25-09-26,Income,450000,Employer Ltd,Monthly salary,1
+17,28-09-26,Saving,18500,Savings Wallet,Transfer to Savings,10
+18,01-10-26,Expense,4500,Simba Supermarket,Groceries,3
+19,03-10-26,Expense,2500,Airtel,Data bundle,5
+20,03-10-26,Expense,120000,Landlord,Monthly rent,6
+21,04-10-26,Expense,4500,Airtel,Data bundle,5
+22,04-10-26,Expense,6000,Cinema,Movie night,8
+23,05-10-26,Expense,1000,Moto Rider,Ride to town,4
+24,06-10-26,Expense,10000,Street Vendor,Snacks,3
+25,07-10-26,Expense,3000,Volcano Bus,Bus fare,4
+26,09-10-26,Expense,2500,Volcano Bus,Bus fare,4
+27,11-10-26,Expense,1500,Volcano Bus,Bus fare,4
+28,12-10-26,Expense,4000,Cinema,Movie night,8
+29,13-10-26,Income,25500,Client B,Tutoring payment,2
+30,20-10-26,Income,75000,Client A,Freelance gig,2
+31,20-10-26,Expense,7500,Pharmacy,Medication,9
+32,25-10-26,Income,450000,Employer Ltd,Monthly salary,1
+33,25-10-26,Expense,8000,Street Vendor,Snacks,3
+34,26-10-26,Expense,2500,Street Vendor,Snacks,3
+35,26-10-26,Expense,7500,Campus Canteen,Lunch,3
+36,26-10-26,Expense,38500,Bookshop,Textbooks,7
+37,28-10-26,Expense,10000,Campus Canteen,Lunch,3
+38,28-10-26,Saving,31500,Savings Wallet,Transfer to Savings,10
+39,03-11-26,Expense,3000,Street Vendor,Snacks,3
+40,03-11-26,Expense,3000,Volcano Bus,Bus fare,4
+41,03-11-26,Expense,120000,Landlord,Monthly rent,6
+42,03-11-26,Expense,12000,Pharmacy,Medication,9
+43,07-11-26,Expense,1000,Volcano Bus,Bus fare,4
+44,10-11-26,Expense,1500,Campus Canteen,Lunch,3
+45,13-11-26,Expense,13000,Street Vendor,Snacks,3
+46,18-11-26,Expense,9500,Campus Canteen,Lunch,3
+47,19-11-26,Expense,2500,Moto Rider,Ride to town,4
+48,20-11-26,Income,75500,Client A,Freelance gig,2
+49,22-11-26,Expense,5000,Airtel,Data bundle,5
+50,23-11-26,Expense,1000,Moto Rider,Ride to town,4
+51,25-11-26,Income,450000,Employer Ltd,Monthly salary,1
+52,25-11-26,Expense,10000,Cinema,Movie night,8
+53,27-11-26,Expense,11000,Simba Supermarket,Groceries,3
+54,28-11-26,Expense,36000,Bookshop,Textbooks,7
+55,28-11-26,Saving,13500,Savings Wallet,Transfer to Savings,10
